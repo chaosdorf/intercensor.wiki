@@ -15,5 +15,3 @@ To play the game, either visit us at the
 come to one of the events we usually attend (most notably the annual Chaos
 Communication Congress). Help from interested coders or designers is also much
 appreciated.
-
-Experiences from past events and [[history]] of the Intercensor Project.
