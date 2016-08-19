@@ -7,7 +7,7 @@ better.
 
 This is meant to show the various methods a government can use to censor their
 citizen's internet access. See also our [26C3 Lightning
-Talk](http://www.chaosdorf.de/projekte/zensurbox/26c3_lt.avi) (in German) for more
+Talk](https://chaosdorf.de/projekte/intercensor/26c3_lt.avi) (in German) for more
 information.
 
 To play the game, either visit us at the
